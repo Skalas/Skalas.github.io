@@ -9,16 +9,13 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro",
-    "recipes:sync": "node scripts/sync-recipes.mjs",
-    "recipes:nutrition": "node scripts/apply-nutrition-audit.mjs"
+    "astro": "astro"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.2.1",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.3",
-    "js-yaml": "^4.3.1"
+    "astro": "^7.5.3"
   },
   "overrides": {
     "css-select": "^7.0.0",
