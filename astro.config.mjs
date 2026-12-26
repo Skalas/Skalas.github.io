@@ -53,6 +53,7 @@ export default defineConfig({
   },
   redirects: {
     '/devops/2015/10/15/docker': '/juay-the-docker',
+    '/recipes': 'https://cocina.skalas.me/',
   },
   image: {
     responsiveStyles: true,
